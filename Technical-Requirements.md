@@ -11,9 +11,4 @@ The signals should be collected at constant sampling rates. The four basic vital
 | ECG          |  ???  | ???  | ???  |  ???  |   |    | 
 
 * When collecting blood pressure using a blood pressure cuff, the maximum sampling rate is ca. 1 minute as there is danger of blood clot. 
-* An additional nice-to-have parameter would be capnometry. 
-
-# Possible Solution Suggestions:
-Please feel free to post your suggestions here or comment/post questions on existing suggestions posted by others.
-
-**A first solution was created by the initial team. The CAD-Files and list of materials as well as their costs is available [here](https://github.com/cadus/Vital-parameter-modules).** To view the EAGLE-files, you can download a free version of EAGLE [here](https://www.autodesk.de/products/eagle/free-download). The complete How-To for this prototype is available [here](https://github.com/cadus/remo2hbo-wiki/blob/master/Bauanleitung_WiringPlan_komplett.pdf).
+* An additional nice-to-have parameter would be capnometry.
